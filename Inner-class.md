@@ -20,5 +20,5 @@ To do this you must provide a reference to the other outer-class object in the n
 expression, using the .new syntax , like this:
 
          
-      outerClass.InnerClass innerClassobj = outerClassName.new innerclass();
+      outerClass.InnerClass innerClassobj = outerClassObj.new innerclass();
 
