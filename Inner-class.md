@@ -12,7 +12,9 @@
 
     >But if you want to make an object of the inner class anywhere except from within a non-static method of the outer                 class, you must specify the type of that object as OuterClassName.InnerClassName   
 
-4. >If you need to produce the reference to the outer-class object, you name the outer class 
+4.  .this and .new tricks
+
+ >If you need to produce the reference to the outer-class object, you name the outer class 
 followed by a dot and this. Sometimes you want to tell some other object to create an object of one of its inner classes. 
 To do this you must provide a reference to the other outer-class object in the new 
 expression, using the .new syntax , like this:
